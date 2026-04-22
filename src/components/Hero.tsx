@@ -21,14 +21,13 @@ export default function Hero() {
               <span className="text-sm font-medium text-zinc-400">Dubai's #1 Social Media Agency</span>
             </div>
             
-            <h1 className="text-5xl md:text-7xl font-display font-bold leading-tight mb-6">
-              Grow Your <span className="text-gold-500">Social Media.</span> <br />
-              Earn More. <span className="text-zinc-500 italic">Work Smarter.</span>
+            <h1 className="text-5xl md:text-8xl font-display font-bold leading-[0.9] mb-8 tracking-tighter">
+              SCALE YOUR <br />
+              <span className="text-gold-500">SOCIAL EMPIRE.</span>
             </h1>
             
-            <p className="text-xl text-zinc-400 mb-8 max-w-xl leading-relaxed">
-              WHS helps creators and businesses unlock monetization on TikTok, YouTube, and Facebook. 
-              We combine deep platform expertise with cutting-edge AI tools to give you a true competitive edge.
+            <p className="text-lg md:text-xl text-zinc-400 mb-10 max-w-xl leading-relaxed font-medium">
+              We turn viewers into revenue. WHS provides expert monetization for TikTok, YouTube, and Facebook with AI-powered efficiency.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-10">

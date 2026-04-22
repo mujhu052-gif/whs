@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Mail, Phone, MapPin, Send, MessageSquare } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, MessageSquare, MessageCircle } from 'lucide-react';
 import React, { useState } from 'react';
 
 export default function Contact() {
@@ -61,10 +61,21 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="text-xl font-bold text-white mb-1">Phone / WhatsApp</h4>
-                  <p className="text-zinc-500 mb-2">Quick questions and fast answers</p>
-                  <a href="tel:+971501234567" className="text-gold-500 font-bold text-lg hover:underline transition-all">
-                    +971 50 123 4567
-                  </a>
+                  <p className="text-zinc-500 mb-2 font-normal">Quick questions and fast answers</p>
+                  <div className="space-y-3">
+                    <a href="tel:+923403516101" className="block text-gold-500 font-bold text-lg hover:underline transition-all">
+                      +92 340 3516101
+                    </a>
+                    <a 
+                      href="https://wa.me/923403516101" 
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 bg-green-600/10 hover:bg-green-600/20 text-green-500 px-4 py-2 rounded-lg border border-green-600/30 font-bold text-sm transition-all"
+                    >
+                      <MessageCircle size={16} />
+                      Chat on WhatsApp
+                    </a>
+                  </div>
                 </div>
               </div>
 
